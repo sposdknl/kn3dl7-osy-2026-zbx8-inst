@@ -2,6 +2,8 @@
 
 **Jan Višek**, 3.I
 
+![Zabbix 8](Images/pigeon.png)
+
 Repozitář obsahuje automatizované nasazení monitorovacího serveru Zabbix 8.0 LTS. Celé prostředí se postaví jedním příkazem `vagrant up`: Vagrant vytvoří virtuální stroj s Debianem 13 a dva shell skripty v něm nainstalují a nakonfigurují databázi, server, webové rozhraní i agenta.
 
 ## Rychlý start
@@ -86,6 +88,23 @@ zabbix_agent2 -t 'web.certificate.get[sposdk.cz,443]'
 
 Ve webu pak v **Monitoring → Latest data** zkontroluj hosty `debian13-visek` a `sposdk.cz`.
 
+## Screenshoty
+
+Webové rozhraní Zabbixu s mým názvem serveru:
+
+![Webové rozhraní Zabbixu](Images/web.png)
+
+Lokální host `debian13-visek` a jeho data:
+
+![Host debian13-visek](Images/debian.png)
+
+Kontrola certifikátu `sposdk.cz`:
+
+![Host sposdk.cz](Images/sposdk.png)
+
+Stav služeb ve virtuálním serveru:
+
+![Aktivní služby](Images/active.png)
 
 ## Na co jsem narazil
 
