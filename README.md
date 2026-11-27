@@ -86,15 +86,6 @@ zabbix_agent2 -t 'web.certificate.get[sposdk.cz,443]'
 
 Ve webu pak v **Monitoring → Latest data** zkontroluj hosty `debian13-visek` a `sposdk.cz`.
 
-## Screenshoty
-
-![Přihlašovací stránka s názvem serveru](Images/web.png)
-
-![Data lokálního hosta](Images/host-data.png)
-
-![Kontrola certifikátu sposdk.cz](Images/cert.png)
-
-![Běžící služby](Images/services.png)
 
 ## Na co jsem narazil
 
